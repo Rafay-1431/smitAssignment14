@@ -22,6 +22,7 @@ header {
   display: flex;
   align-items: center;
   gap: 8px;
+  font-size: bold;
 }
 .logo {
   display: flex;
@@ -132,38 +133,273 @@ a {
   font-weight: 700;
 }
 .main-content {
-  background-color: white;
-  padding-top: 80px;
-}
-.section-container {
+  width: 100%;
   max-width: 1200px;
   margin: 0px auto;
-  padding: 60px 5%;
+  padding: 100px 0px;
   text-align: center;
 }
-.section-container h2 {
+.section-container {
+  margin-bottom: 50px;
+}
+.specialties-section h2 {
+  margin-top: 50px;
+  margin-bottom: 3px;
   font-size: 40px;
   font-weight: 700;
-  margin-bottom: 50px;
   color: rgb(47, 62, 70);
 }
+.doctors-section h2 {
+  margin-bottom: 25px;
+  font-size: 28.8px;
+  font-weight: 700;
+  color: rgb(0, 168, 150);
+}
 .underline {
-  display: block;
-  width: 60px;
+  width: 80px;
   height: 4px;
-  background-color: #00d4a7;
-  margin: 0 auto 50px;
+  background-color: rgb(2, 195, 154);
+  margin: 0 auto 40px auto;
 }
 .specialties-container {
-    display: flex;
-    justify-content: center;
-    gap: 30px;
-    padding-bottom: 60px;
+  display: flex;
+  justify-content: space-around;
+  gap: 25px;
 }
 .specialty-card {
-    background-color: #ffffff;
-    border-radius: 10px;
-    padding: 30px 20px;
-    width: 250px;
-    text-align: center;   
+  background-color: rgb(248, 249, 250);
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid rgb(224, 224, 224);
+  width: 100%;
+  max-width: 260px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 2s ease-in-out;
+  margin-top: 50px;
+  cursor: pointer;
+}
+.specialty-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+.icon-special {
+  font-size: 48px;
+  color: rgb(0, 168, 150);
+  font-weight: 900;
+  transition: color 1.5s ease, font-size 0.3s ease;
+}
+.specialty-card h3 {
+  font-size: 19.2px;
+  color: rgb(47, 62, 70);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.specialty-card p {
+  color: rgb(47, 62, 70);
+  line-height: 25.6px;
+}
+.specialty-card:hover .icon-special {
+  font-size: 20px;
+  color: rgb(40, 100, 94);
+}
+.parent-doctor {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-bottom: 40px;
+}
+.doctor-card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding-bottom: 20px;
+  width: 100%;
+  max-width: 300px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.5s ease-in-out;
+  cursor: pointer;
+}
+.doctor-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+.doctor-image {
+  margin-bottom: 15px;
+}
+.doctor-card h4 {
+  color: rgb(47, 62, 70);
+  font-weight: 600;
+}
+.doctor-card p {
+  font-size: 14.4px;
+  color: rgb(0, 168, 150);
+  font-style: italic;
+}
+.services-section {
+  text-align: center;
+  background-color: rgb(248, 249, 250);
+  padding-bottom: 100px;
+}
+.services-section h2::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background-color: rgb(2, 195, 154);
+  bottom: -15px;
+}
+.services-section h2 {
+  margin-bottom: 60px;
+  position: relative;
+  font-size: 40px;
+  padding-top: 50px;
+  color: rgb(47, 62, 70);
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+.services-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  padding-top: 20px;
+}
+.services-card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 30px;
+  border-bottom: 3px solid transparent;
+  transition: all 0.5s ease-in-out;
+  cursor: pointer;
+  max-width: 350px;
+}
+.services-card:hover {
+  transform: none;
+  border-bottom: 3px solid #17b38e;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+.icon-service {
+  font-size: 56px;
+  color: rgb(2, 195, 154);
+  margin-bottom: 15px;
+  transition: color 1s ease, font-size 0.3s ease;
+}
+.services-card:hover .icon-service {
+  font-size: 30px;
+  color: #00b48c;
+}
+.services-card h3 {
+  font-size: 22.4px;
+  color: 22.4px;
+  font-weight: 700;
+}
+.stats-bar {
+  background-color: rgb(0, 168, 150);
+  color: #fff;
+  padding: 30px 20px;
+}
+.stats-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  max-width: 1200px;
+}
+.stat-item{
+  text-align: center;
+  padding: 10px 15px;
+  min-width: 150px;
+}
+.stat-icon {
+  font-size: 48px;
+  font-weight: 900;
+}
+.stat-number{
+  font-size: 40px;
+  font-weight: 700;
+}
+.stat-text{
+  font-size: 17.6px;
+  font-weight: 300;
+}
+footer {
+    background-color: #3a4b60; 
+    color: white;
+}
+
+.footer-top {
+    padding: 60px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-logo {
+    color: #17b38e;
+    font-size: 1.6em;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.footer-col h3 {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    font-weight: 600;
+    
+    color: #17b38e; 
+}
+
+.info-col p {
+    font-size: 0.9em;
+    line-height: 1.6;
+    opacity: 0.8;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.footer-col a, .footer-col address p {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9em;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.footer-col a:hover {
+    opacity: 1;
+    color: #17b38e;
+}
+
+.footer-col i {
+    margin-right: 10px;
+    color: #17b38e;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 20px 20px;
+}
+
+.footer-bottom p {
+    font-size: 0.8em;
+    opacity: 0.6;
 }
